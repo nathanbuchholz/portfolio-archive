@@ -11,7 +11,7 @@ export const skills: SkillCategory[] = [
       'Groovy',
       'TypeScript',
       'Perl',
-      'Bash',
+      'Shell Scripting',
       'GDScript',
     ],
   },
@@ -69,6 +69,7 @@ export const skills: SkillCategory[] = [
       'Presto',
       'Trino',
       'ETL',
+      'Superset',
     ],
   },
   {

@@ -2,6 +2,23 @@ import type { Project } from '../types'
 
 export const projects: Project[] = [
   {
+    title: 'Population Names Pipeline',
+    description:
+      'A full-stack data engineering project that ingests forename and surname data from 13 UK, Irish, and US government sources, transforms it through a medallion architecture (dbt, PostgreSQL), and serves it via FastAPI with Superset dashboards. Orchestrated by Airflow 3 with asset-driven DAGs, per-source quality gates, and rejected-row tracking. Runs locally with Docker Compose and includes an optional AWS deployment using Terraform, ECS Fargate, and RDS.',
+    tech: [
+      'Python',
+      'FastAPI',
+      'Airflow',
+      'dbt',
+      'PostgreSQL',
+      'Docker',
+      'Terraform',
+      'AWS',
+    ],
+    liveUrl: 'https://github.com/nathanbuchholz/population-names',
+    liveUrlName: 'Source Code',
+  },
+  {
     title: 'Soccer Juggling Game',
     description:
       'A physics-based soccer juggling game built with React, TypeScript, Canvas 2D, and Matter.js. Features a guided tutorial, combo scoring, collectibles, configurable settings, and high score tracking. Click the soccer ball in the nav bar to play!',
