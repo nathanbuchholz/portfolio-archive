@@ -1,6 +1,6 @@
 # Nathan Buchholz - Portfolio
 
-Personal portfolio site.
+Snapshot of my personal portfolio site. Active development is continuing in a private repo.
 
 **Live:** [nathanbuchholz.dev](https://nathanbuchholz.dev)
 
